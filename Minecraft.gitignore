@@ -1,0 +1,73 @@
+.*
+
+# worlds
+world*
+PG-*
+
+# other minecraft stuff
+libraries
+
+# java
+**/*.jar
+**/*.war
+**/*.nar
+**/*.ear
+**/bin
+**/target/
+**/*.class
+**/jdk-*/
+*.ctxt
+
+# large plugins with static content
+bluemap
+plugins/**/*.schem
+plugins/BlueArcade3/data
+plugins/BlueArcade3/menus
+plugins/BlueArcade3/modules
+plugins/BlueArcade3/sounds
+plugins/dynmap/web
+plugins/InteractiveChatDiscordSrvAddon/built-in
+
+# plugins with data we do not need to track
+plugins/Essentials/userdata
+plugins/SkinsRestorer/skins
+plugins/SkinsRestorer/cache
+plugins/SkinsRestorer/players
+plugins/ImageEmojis/emojis
+plugins/ImageFrame/players
+plugins/TabTPS/userdata
+plugins/DiscordSRV/accounts.aof
+plugins/ProtocolLib/lastupdate
+
+# databases. maybe keep it? idk i don't need it
+**/*.dat
+**/*.sqlite3
+**/*.sqlite
+**/*.sqlite3
+**/*.db
+**/*.db3
+**/*.s3db
+**/*.sl3
+
+# logs
+**/logs
+**/*.log
+
+# temp
+**/tmp
+**/*.tmp*
+
+# media
+**/*.png
+**/*.gif
+**/*.jpg
+**/*.webp
+
+# binaries
+**/*.bin
+**/*.zip
+**/*.tar.gz
+**/*.rar
+
+# what the fuck are those binaries
+**/*.bd
