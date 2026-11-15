@@ -1,7 +1,8 @@
 .*
+!.gitignore
 
 # worlds
-world*
++/world*/
 PG-*
 
 # other minecraft stuff
